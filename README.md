@@ -2,7 +2,7 @@
 
 ## 1. Descripción general del proyecto
 
-Este proyecto consiste en la implementación de un asistente virtual integrado al sistema IISEM, orientado a optimizar la consulta de información académica, administrativa, financiera y operativa para el rol Director.
+Este proyecto consiste en la implementación de un asistente virtual integrado al sistema IISEM, orientado a optimizar la consulta de información académica, administrativa y operativa para el rol Director.
 
 El asistente permite que el director realice preguntas en lenguaje natural, por ejemplo:
 

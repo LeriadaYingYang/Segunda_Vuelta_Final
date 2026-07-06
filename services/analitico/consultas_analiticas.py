@@ -192,8 +192,6 @@ def detalle_plantilla_estudio_por_salon_id(salon_id):
         sm.status AS estado_modulo,
         sm.start_date AS inicio_modulo,
         sm.end_date AS fin_modulo,
-        sm.start_time AS hora_inicio,
-        sm.end_time AS hora_fin,
 
         profesor_profile.name AS profesor,
         profesor_profile.dni AS dni_profesor,
@@ -268,8 +266,6 @@ def modulos_por_salon_id(salon_id):
         sm.status AS estado_modulo,
         sm.start_date,
         sm.end_date,
-        sm.start_time,
-        sm.end_time,
         COUNT(DISTINCT sms.student_id) AS total_alumnos,
         COUNT(DISTINCT smp.professor_id) AS total_profesores
     FROM study_modules sm
@@ -281,9 +277,7 @@ def modulos_por_salon_id(salon_id):
         sm.name,
         sm.status,
         sm.start_date,
-        sm.end_date,
-        sm.start_time,
-        sm.end_time
+        sm.end_date
     ORDER BY sm.start_date, sm.name
     """
     return ejecutar_sql(sql, (salon_id,))

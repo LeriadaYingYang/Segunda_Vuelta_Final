@@ -1,0 +1,37 @@
+{
+    "numero_auditoria": 53,
+    "codigo_auditoria": "AUD-053",
+    "titulo": "EMPRENDIMIENTO_PASTELERO",
+    "id": "5d4ccdd4-27c7-488d-8ce2-1c4f70081a7c",
+    "fecha": "2026-07-06",
+    "hora": "06:32:21",
+    "timestamp": "2026-07-06T06:32:21.490136",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "Emprendimiento pastelero",
+    "respuesta": "No tengo acceso a ese dato en este momento. Debe consultarse desde el módulo correspondiente.\n\nPara revisar los créditos y la estructura detallada del módulo de Emprendimiento pastelero, le sugiero ingresar desde su panel de Director a la sección de Gestor del instituto y seleccionar la opción de Plantillas académicas base para visualizar la información de la carrera asociada.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "134971170000002",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": null,
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "academico",
+        "ultima_operacion": "resumen_modulo",
+        "ultima_entidad_consultada": "salon"
+    },
+    "error": null
+}

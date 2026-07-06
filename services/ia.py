@@ -568,7 +568,13 @@ def responder_con_gemini(pregunta, session_id="director", director_id=None):
             error=e
         )
 
-        return f"Ocurrió un problema interno: {str(e)}"
+        return (
+            "No pude completar esa consulta en este momento. "
+            "Es posible que esa sección todavía no esté habilitada para el asistente "
+            "o que falte ajustar la consulta con la estructura real de la base de datos. "
+            "Intenta con una consulta más específica, por ejemplo: alumnos de una carrera, "
+            "profesores por carrera, deudas o resumen de pagos."
+        )
 
 def validar_intent_antes_de_consultar(intent, sesion, pregunta):
     accion = intent.get("accion")

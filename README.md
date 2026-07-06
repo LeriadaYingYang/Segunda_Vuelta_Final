@@ -18,6 +18,13 @@ La finalidad es reducir el tiempo de búsqueda manual dentro de los módulos del
 
 El asistente no reemplaza la base de datos ni modifica registros directamente, su función principal es interpretar consultas, dirigirlas hacia funciones seguras, obtener datos reales desde MySQL y redactar una respuesta clara para el usuario.
 
+Para que funcione en su .env agregar
+GEMINI_API_KEY= ...
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_NAME= ...
+DB_USER=root
+DB_PASSWORD= ...
 ---
 
 ## 2. Objetivo general

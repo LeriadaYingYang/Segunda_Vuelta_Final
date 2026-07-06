@@ -1,0 +1,131 @@
+{
+    "numero_auditoria": 16,
+    "codigo_auditoria": "AUD-016",
+    "titulo": "USUARIOS_PROFESORES_POR_CARRERA_BARTENDER",
+    "id": "1817bc65-7de4-4377-aac9-c6c0a503a080",
+    "fecha": "2026-07-06",
+    "hora": "00:35:21",
+    "timestamp": "2026-07-06T00:35:21.713054",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "cuantos profesores tenemos de bartender",
+    "respuesta": "Se han encontrado 2 profesores para la carrera de Bartender:\n\n1. Carlos Eduardo Benites Paredes: DNI 71000001, código I00000003, correo profesor01@iisem.edu.pe, estado activo. Cuenta con 6 módulos asignados y 3 salones asignados.\n\n2. Valeria Isabel León Mendoza: DNI 71000002, código I00000004, correo profesor02@iisem.edu.pe, estado activo. Cuenta con 3 módulos asignados y 3 salones asignados.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "usuarios",
+        "operacion": "profesores_por_carrera",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": "Bartender"
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "profesores_por_carrera",
+        "carrera_buscada": "Bartender",
+        "total": 2,
+        "profesores": [
+            {
+                "id": 3,
+                "codigo_usuario": "I00000003",
+                "role": "profesor",
+                "access_status": "activo",
+                "user_status": "activo",
+                "profesor": "Carlos Eduardo Benites Paredes",
+                "dni": "71000001",
+                "personal_email": "profesor01@iisem.edu.pe",
+                "phone": "901200001",
+                "especialidad": "Bartender",
+                "carrera": "Bartender",
+                "modulos_asignados": 6,
+                "salones_asignados": 3
+            },
+            {
+                "id": 4,
+                "codigo_usuario": "I00000004",
+                "role": "profesor",
+                "access_status": "activo",
+                "user_status": "activo",
+                "profesor": "Valeria Isabel León Mendoza",
+                "dni": "71000002",
+                "personal_email": "profesor02@iisem.edu.pe",
+                "phone": "901200002",
+                "especialidad": "Bartender",
+                "carrera": "Bartender",
+                "modulos_asignados": 3,
+                "salones_asignados": 3
+            }
+        ]
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 12,
+            "codigo_usuario": "I00000012",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Brenda Camila Paredes Rubio",
+            "dni": "72000002",
+            "personal_email": "alumno02@iisem.edu.pe",
+            "phone": "902300002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000002",
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "profesores_por_carrera",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

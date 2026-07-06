@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 42,
+    "codigo_auditoria": "AUD-042",
+    "titulo": "RENDIMIENTO_DEL_ALUMNO_MARICIELO_FERNANDA_BRAVO_LINARES",
+    "id": "f8c8d594-c9b7-4653-8d28-56dc007880e4",
+    "fecha": "2026-07-06",
+    "hora": "01:07:08",
+    "timestamp": "2026-07-06T01:07:08.459542",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "rendimiento del alumno Maricielo Fernanda Bravo Linares",
+    "respuesta": "El rendimiento académico de la alumna Maricielo Fernanda Bravo Linares en la carrera de Bartender, salón Bartender - Promoción 2026, se resume de la siguiente manera:\n\n1. Coctelería clásica y moderna: Módulo en curso con un promedio de 18.50. Se han registrado todas sus actividades correspondientes.\n\n2. Barismo y bebidas calientes: Módulo programado. Actualmente registra 6 actividades con nota 0.00, indicando que requiere reforzamiento.\n\n3. Gestión operativa de bar: Módulo finalizado. Registra todas sus notas con promedio 0.00, lo que indica que requiere atención en su desempeño para este módulo.\n\nSi desea conocer el detalle de alguna actividad o unidad específica de estos módulos, puede solicitarlo.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": "{'alumno': {'id': 20, 'codigo_usuario': 'I00000020', 'role': 'alumno', 'access_status': 'activo', 'user_status': 'activo', 'name': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'personal_email': 'alumno10@iisem.edu.pe', 'phone': '902300010', 'especialidad': 'Bartender'}, 'estado_notas': [{'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'codigo_usuario': 'I00000020', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo_id': 8, 'modulo': 'Barismo y bebidas calientes', 'estado_modulo': 'programado', 'estado_academico': 'matriculado', 'actividades': 6, 'notas_registradas': 6, 'promedio': Decimal('0.00')}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'codigo_usuario': 'I00000020', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo_id': 7, 'modulo': 'Coctelería clásica y moderna', 'estado_modulo': 'en_curso', 'estado_academico': 'cursando', 'actividades': 6, 'notas_registradas': 6, 'promedio': Decimal('18.50')}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'codigo_usuario': 'I00000020', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo_id': 9, 'modulo': 'Gestión operativa de bar', 'estado_modulo': 'finalizado', 'estado_academico': 'matriculado', 'actividades': 6, 'notas_registradas': 6, 'promedio': Decimal('0.00')}], 'detalle_notas': [{'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Extracción de espresso', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Extracción de espresso', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Latte art básico', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Latte art básico', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Control de calidad de bebidas', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Control de calidad de bebidas', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Mise en place de bar', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('18.00'), 'status': 'registrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Mise en place de bar', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('19.00'), 'status': 'registrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Preparación de cocteles', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('18.00'), 'status': 'registrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Preparación de cocteles', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('19.00'), 'status': 'registrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Servicio y atención al cliente', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('18.00'), 'status': 'registrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Servicio y atención al cliente', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('19.00'), 'status': 'registrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'unidad': 'Costeo de bebidas', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'unidad': 'Costeo de bebidas', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'unidad': 'Inventario de insumos', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'unidad': 'Inventario de insumos', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'unidad': 'Seguridad e higiene en barra', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}, {'alumno': 'Maricielo Fernanda Bravo Linares', 'dni': '72000010', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'unidad': 'Seguridad e higiene en barra', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('0.00'), 'status': 'registrado', 'observation': 'Requiere reforzamiento.'}]}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "72000010",
+        "ultimo_dominio": "academico",
+        "ultima_operacion": "notas_alumno",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

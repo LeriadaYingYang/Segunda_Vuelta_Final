@@ -10,6 +10,10 @@ ACCIONES_PERMITIDAS = [
     "profesor_modulos",
     "profesor_asistencia",
     "profesor_horarios",
+    "profesor_cantidad",
+    "profesor_por_salon",
+    "profesor_por_modulo",
+
     "carrera_listar",
     "carrera_detalle",
 
@@ -23,11 +27,7 @@ ACCIONES_PERMITIDAS = [
     "resumen_pagos",
     "resumen_notas",
 
-    "orientacion_general",
-
-    "profesor_cantidad",
-    "profesor_por_salon",
-    "profesor_por_modulo",
+    "orientacion_general"
 ]
 
 

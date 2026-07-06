@@ -1,0 +1,100 @@
+{
+    "numero_auditoria": 32,
+    "codigo_auditoria": "AUD-032",
+    "titulo": "USUARIOS_CANTIDAD_ALUMNOS_BARTENDER",
+    "id": "8408fbb8-64cf-41c5-88a0-0cbdfab117b5",
+    "fecha": "2026-07-06",
+    "hora": "00:53:09",
+    "timestamp": "2026-07-06T00:53:09.155892",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "cuantos salones tiene bartender",
+    "respuesta": "No tengo acceso a ese dato en este momento. Debe consultarse desde el módulo correspondiente.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "usuarios",
+        "operacion": "cantidad_alumnos",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": "Bartender"
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "cantidad_alumnos",
+        "resultado": {
+            "total_alumnos": 41
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000001",
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "cantidad_alumnos",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

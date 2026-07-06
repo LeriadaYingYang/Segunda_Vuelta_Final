@@ -27,7 +27,12 @@ def crear_sesion_vacia():
             "referencia": None
         },
 
-        "opciones_pendientes": None
+        "opciones_pendientes": None,
+        "consulta_pendiente": None,
+        "ultimo_plan_analitico": None,
+        "ultimo_dominio": None,
+        "ultima_operacion": None,
+        "ultima_entidad_consultada": None,
     }
 
 
@@ -142,14 +147,14 @@ def obtener_ultimo_dni(session_id):
     return sesion.get("ultimo_dni")
 
 
-def guardar_opciones(session_id, tipo, opciones):
+def guardar_opciones(session_id, tipo, opciones, intent_original=None):
     sesion = obtener_sesion(session_id)
 
     sesion["opciones_pendientes"] = {
         "tipo": tipo,
-        "opciones": opciones or []
+        "opciones": opciones or [],
+        "intent_original": intent_original
     }
-
 
 def obtener_opciones(session_id):
     sesion = obtener_sesion(session_id)
@@ -167,3 +172,53 @@ def limpiar_sesion(session_id):
 
 def limpiar_todas_las_sesiones():
     SESIONES.clear()
+
+def guardar_consulta_pendiente(session_id, intent, mensaje=None):
+    sesion = obtener_sesion(session_id)
+
+    sesion["consulta_pendiente"] = {
+        "intent": intent,
+        "mensaje": mensaje
+    }
+
+
+def obtener_consulta_pendiente(session_id):
+    sesion = obtener_sesion(session_id)
+    return sesion.get("consulta_pendiente")
+
+
+def limpiar_consulta_pendiente(session_id):
+    sesion = obtener_sesion(session_id)
+    sesion["consulta_pendiente"] = None
+
+def guardar_plan_analitico(session_id, plan):
+    sesion = obtener_sesion(session_id)
+
+    if not isinstance(plan, dict):
+        return
+
+    sesion["ultimo_plan_analitico"] = plan
+    sesion["ultimo_dominio"] = plan.get("dominio")
+    sesion["ultima_operacion"] = plan.get("operacion")
+
+    entidades = plan.get("entidades") or {}
+
+    if entidades.get("alumno"):
+        sesion["ultima_entidad_consultada"] = "alumno"
+
+    elif entidades.get("profesor"):
+        sesion["ultima_entidad_consultada"] = "profesor"
+
+    elif entidades.get("carrera"):
+        sesion["ultima_entidad_consultada"] = "carrera"
+
+    elif entidades.get("salon"):
+        sesion["ultima_entidad_consultada"] = "salon"
+
+    elif entidades.get("modulo"):
+        sesion["ultima_entidad_consultada"] = "modulo"
+
+
+def obtener_ultimo_plan_analitico(session_id):
+    sesion = obtener_sesion(session_id)
+    return sesion.get("ultimo_plan_analitico")

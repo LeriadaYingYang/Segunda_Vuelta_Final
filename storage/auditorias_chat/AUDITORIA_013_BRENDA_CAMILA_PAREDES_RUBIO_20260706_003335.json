@@ -1,0 +1,59 @@
+{
+    "numero_auditoria": 13,
+    "codigo_auditoria": "AUD-013",
+    "titulo": "BRENDA_CAMILA_PAREDES_RUBIO",
+    "id": "7fc6e1a1-f37b-40ac-b28e-f8b07ad8787e",
+    "fecha": "2026-07-06",
+    "hora": "00:33:35",
+    "timestamp": "2026-07-06T00:33:35.823441",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "Brenda Camila Paredes Rubio",
+    "respuesta": "Los registros académicos de Brenda Camila Paredes Rubio en el salón Bartender - Promoción 2024 son los siguientes:\n\n1. Barismo y bebidas calientes: Promedio 15.50, estado aprobado.\n2. Coctelería clásica y moderna: Promedio 14.50, estado aprobado.\n3. Gestión operativa de bar: Promedio 16.50, estado aprobado.\n\nEn todos los módulos mencionados, la alumna cuenta con todas sus notas registradas. Si desea conocer el detalle de las calificaciones por cada unidad, actividad o grupo de evaluación, indíqueme en qué módulo específico requiere profundizar.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": "{'alumno': {'id': 12, 'codigo_usuario': 'I00000012', 'role': 'alumno', 'access_status': 'activo', 'user_status': 'activo', 'name': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'personal_email': 'alumno02@iisem.edu.pe', 'phone': '902300002', 'especialidad': 'Bartender'}, 'estado_notas': [{'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'codigo_usuario': 'I00000012', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo_id': 2, 'modulo': 'Barismo y bebidas calientes', 'estado_modulo': 'finalizado', 'estado_academico': 'aprobado', 'actividades': 6, 'notas_registradas': 6, 'promedio': Decimal('15.50')}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'codigo_usuario': 'I00000012', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo_id': 1, 'modulo': 'Coctelería clásica y moderna', 'estado_modulo': 'finalizado', 'estado_academico': 'aprobado', 'actividades': 6, 'notas_registradas': 6, 'promedio': Decimal('14.50')}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'codigo_usuario': 'I00000012', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo_id': 3, 'modulo': 'Gestión operativa de bar', 'estado_modulo': 'finalizado', 'estado_academico': 'aprobado', 'actividades': 6, 'notas_registradas': 6, 'promedio': Decimal('16.50')}], 'detalle_notas': [{'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Extracción de espresso', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('17.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Extracción de espresso', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('14.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Latte art básico', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('17.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Latte art básico', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('14.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Control de calidad de bebidas', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('17.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'unidad': 'Control de calidad de bebidas', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('14.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Mise en place de bar', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('16.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Mise en place de bar', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('13.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Preparación de cocteles', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('16.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Preparación de cocteles', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('13.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Servicio y atención al cliente', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('16.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'unidad': 'Servicio y atención al cliente', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('13.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'unidad': 'Costeo de bebidas', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('18.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'unidad': 'Costeo de bebidas', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('15.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'unidad': 'Inventario de insumos', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('18.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'unidad': 'Inventario de insumos', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('15.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'unidad': 'Seguridad e higiene en barra', 'grupo': 'Teoría', 'actividad': 'Evaluación escrita', 'nota': Decimal('18.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}, {'alumno': 'Brenda Camila Paredes Rubio', 'dni': '72000002', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'unidad': 'Seguridad e higiene en barra', 'grupo': 'Práctica', 'actividad': 'Trabajo práctico', 'nota': Decimal('15.00'), 'status': 'cerrado', 'observation': 'Rendimiento aceptable.'}]}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 12,
+            "codigo_usuario": "I00000012",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Brenda Camila Paredes Rubio",
+            "dni": "72000002",
+            "personal_email": "alumno02@iisem.edu.pe",
+            "phone": "902300002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 12,
+            "codigo_usuario": "I00000012",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Brenda Camila Paredes Rubio",
+            "dni": "72000002",
+            "personal_email": "alumno02@iisem.edu.pe",
+            "phone": "902300002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": null,
+        "ultimo_dni": "72000002",
+        "ultimo_dominio": "academico",
+        "ultima_operacion": "notas_alumno",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

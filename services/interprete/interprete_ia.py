@@ -19,6 +19,7 @@ def crear_intencion_segura():
         "nombre": None,
         "dni": None,
         "referencia": None,
+        "mes": None,
         "bloqueado": False,
         "motivo": None
     }
@@ -145,6 +146,7 @@ Reglas:
 17. Si pregunta cuántos profesores hay, usa accion "profesor_cantidad".
 18. Si pregunta qué profesor fue asignado a un salón, usa accion "profesor_por_salon" y coloca el nombre del salón en "nombre".
 19. Si pregunta quién dicta o qué profesor tiene un módulo, usa accion "profesor_por_modulo" y coloca el módulo en "nombre".
+20. Si el usuario menciona un mes como enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, setiembre, octubre, noviembre o diciembre, devuelve el número del mes en el campo "mes".
 
 Intención básica detectada:
 {intencion_basica}
@@ -162,6 +164,7 @@ Devuelve exactamente este formato:
   "nombre": null,
   "dni": null,
   "referencia": null,
+  "mes": null,
   "bloqueado": false,
   "motivo": null
 }}
@@ -184,6 +187,9 @@ Devuelve exactamente este formato:
 
         if not intent.get("referencia"):
             intent["referencia"] = intencion_basica.get("referencia")
+
+        if not intent.get("mes"):
+            intent["mes"] = intencion_basica.get("mes")
 
         if not intent.get("entidad"):
             intent["entidad"] = intencion_basica.get("entidad")

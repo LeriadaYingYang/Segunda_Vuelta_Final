@@ -1,0 +1,95 @@
+{
+    "numero_auditoria": 43,
+    "codigo_auditoria": "AUD-043",
+    "titulo": "FINANCIERO_RESUMEN_PAGOS",
+    "id": "045ef439-a2ec-40c4-90fb-e79cadeccafb",
+    "fecha": "2026-07-06",
+    "hora": "01:08:33",
+    "timestamp": "2026-07-06T01:08:33.132267",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "trabajo 12 horas y se le paga 20 soles cuanto debo darle",
+    "respuesta": "Para calcular el pago por 12 horas a razón de 20 soles por hora, el monto total a pagar es de 240 soles.\n\nLe recuerdo que en el sistema IISEM, la gestión de pagos y honorarios docentes debe registrarse en el módulo administrativo correspondiente para mantener el control financiero, la deuda del instituto y los registros de las horas dictadas. Si requiere registrar este pago en el historial de algún profesor, debe dirigirse a la sección de pagos o gestión docente para realizar el cargo efectivo.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "financiero",
+        "operacion": "resumen_pagos",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": "{'tipo_reporte': 'resumen_pagos', 'resultado': {'total_alumnos_con_finanzas': 40, 'alumnos_con_deuda': 9, 'monto_total': Decimal('52740.00'), 'monto_pagado': Decimal('47026.00'), 'deuda_total': Decimal('5714.00')}}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "72000010",
+        "ultimo_dominio": "financiero",
+        "ultima_operacion": "resumen_pagos",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

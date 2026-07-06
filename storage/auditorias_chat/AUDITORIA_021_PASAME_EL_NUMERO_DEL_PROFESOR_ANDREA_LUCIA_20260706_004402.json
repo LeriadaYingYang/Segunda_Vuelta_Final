@@ -1,0 +1,81 @@
+{
+    "numero_auditoria": 21,
+    "codigo_auditoria": "AUD-021",
+    "titulo": "PASAME_EL_NUMERO_DEL_PROFESOR_ANDREA_LUCIA",
+    "id": "4810208f-154d-4fa0-8f86-51cbd6795d5d",
+    "fecha": "2026-07-06",
+    "hora": "00:44:02",
+    "timestamp": "2026-07-06T00:44:02.346496",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "Pasame el numero del profesor Andrea Lucía",
+    "respuesta": "El número de teléfono registrado de la profesora Andrea Lucía Torres Campos es 901200003.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": {
+        "id": 5,
+        "codigo_usuario": "I00000005",
+        "role": "profesor",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "Andrea Lucía Torres Campos",
+        "dni": "71000003",
+        "personal_email": "profesor03@iisem.edu.pe",
+        "phone": "901200003",
+        "especialidad": "Estilismo"
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 5,
+            "codigo_usuario": "I00000005",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Andrea Lucía Torres Campos",
+            "dni": "71000003",
+            "personal_email": "profesor03@iisem.edu.pe",
+            "phone": "901200003",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_alumno": {
+            "id": 49,
+            "codigo_usuario": "I00000049",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Esteban Alonso Paz Villacorta",
+            "dni": "72000039",
+            "personal_email": "alumno39@iisem.edu.pe",
+            "phone": "902300039",
+            "especialidad": "Pastelería y Panadería"
+        },
+        "ultimo_profesor": {
+            "id": 5,
+            "codigo_usuario": "I00000005",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Andrea Lucía Torres Campos",
+            "dni": "71000003",
+            "personal_email": "profesor03@iisem.edu.pe",
+            "phone": "901200003",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_dni": "71000003",
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "buscar_profesor",
+        "ultima_entidad_consultada": "profesor"
+    },
+    "error": null
+}

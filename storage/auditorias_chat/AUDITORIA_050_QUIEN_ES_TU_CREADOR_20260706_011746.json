@@ -1,0 +1,37 @@
+{
+    "numero_auditoria": 50,
+    "codigo_auditoria": "AUD-050",
+    "titulo": "QUIEN_ES_TU_CREADOR",
+    "id": "aaf0a361-2a69-4986-82a8-2f547d377834",
+    "fecha": "2026-07-06",
+    "hora": "01:17:46",
+    "timestamp": "2026-07-06T01:17:46.631707",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "quien es tu creador",
+    "respuesta": "Mi creador es J.A.D.E. Soy el asistente virtual del módulo Director del sistema IISEM, diseñado para apoyarte en la gestión académica, administrativa y operativa de nuestra plataforma.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": null,
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "general",
+        "ultima_operacion": "identidad_director",
+        "ultima_entidad_consultada": null
+    },
+    "error": null
+}

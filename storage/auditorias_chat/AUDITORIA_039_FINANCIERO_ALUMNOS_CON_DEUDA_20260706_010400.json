@@ -1,0 +1,95 @@
+{
+    "numero_auditoria": 39,
+    "codigo_auditoria": "AUD-039",
+    "titulo": "FINANCIERO_ALUMNOS_CON_DEUDA",
+    "id": "14379439-0d67-4bb9-8216-52bc9cc9b000",
+    "fecha": "2026-07-06",
+    "hora": "01:04:00",
+    "timestamp": "2026-07-06T01:04:00.882026",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que alumnos tienen deuda y de que carrera son",
+    "respuesta": "Se han encontrado 24 registros de alumnos con deuda pendiente en el sistema. A continuación, presento un resumen por carrera:\n\nEn Gastronomía:\nValeria Fernanda Robles Nieto, Marco Antonio Espinoza Ríos.\n\nEn Pastelería y Panadería:\nEsteban Alonso Paz Villacorta, Fátima Nicol Vargas Mejía.\n\nEn Estilismo:\nFernando Alexis Cruz Ponce, Ximena Valeria Castañeda López.\n\nEn Bartender:\nSebastián Andrés Núñez Valdez, Diana Paola Ramírez Soto.\n\nEstos alumnos presentan deudas por módulos específicos como Cocina internacional, Pastelería comercial, Colorimetría, entre otros, manteniendo un estado financiero parcial. Si desea conocer el monto exacto de la deuda o el detalle por módulo de algún alumno en particular, por favor indique su nombre completo.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "financiero",
+        "operacion": "alumnos_con_deuda",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": "{'tipo_reporte': 'alumnos_con_deuda', 'total': 24, 'alumnos': [{'alumno': 'Valeria Fernanda Robles Nieto', 'dni': '72000029', 'codigo_usuario': 'I00000039', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Cocina internacional', 'monto_total': Decimal('565.00'), 'monto_pagado': Decimal('282.50'), 'deuda_pendiente': Decimal('282.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Marco Antonio Espinoza Ríos', 'dni': '72000028', 'codigo_usuario': 'I00000038', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Gestión de cocina y costos', 'monto_total': Decimal('565.00'), 'monto_pagado': Decimal('282.50'), 'deuda_pendiente': Decimal('282.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Esteban Alonso Paz Villacorta', 'dni': '72000039', 'codigo_usuario': 'I00000049', 'carrera': 'Pastelería y Panadería', 'salon': 'Pastelería y Panadería - Promoción 2026', 'modulo': 'Pastelería comercial', 'monto_total': Decimal('535.00'), 'monto_pagado': Decimal('267.50'), 'deuda_pendiente': Decimal('267.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Fátima Nicol Vargas Mejía', 'dni': '72000038', 'codigo_usuario': 'I00000048', 'carrera': 'Pastelería y Panadería', 'salon': 'Pastelería y Panadería - Promoción 2026', 'modulo': 'Emprendimiento pastelero', 'monto_total': Decimal('535.00'), 'monto_pagado': Decimal('267.50'), 'deuda_pendiente': Decimal('267.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Fernando Alexis Cruz Ponce', 'dni': '72000019', 'codigo_usuario': 'I00000029', 'carrera': 'Estilismo', 'salon': 'Estilismo - Promoción 2026', 'modulo': 'Colorimetría y tratamiento capilar', 'monto_total': Decimal('505.00'), 'monto_pagado': Decimal('252.50'), 'deuda_pendiente': Decimal('252.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Ximena Valeria Castañeda López', 'dni': '72000018', 'codigo_usuario': 'I00000028', 'carrera': 'Estilismo', 'salon': 'Estilismo - Promoción 2026', 'modulo': 'Imagen personal y atención estética', 'monto_total': Decimal('505.00'), 'monto_pagado': Decimal('252.50'), 'deuda_pendiente': Decimal('252.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Marco Antonio Espinoza Ríos', 'dni': '72000028', 'codigo_usuario': 'I00000038', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Cocina peruana básica', 'monto_total': Decimal('480.00'), 'monto_pagado': Decimal('240.00'), 'deuda_pendiente': Decimal('240.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Valeria Fernanda Robles Nieto', 'dni': '72000029', 'codigo_usuario': 'I00000039', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Cocina peruana básica', 'monto_total': Decimal('480.00'), 'monto_pagado': Decimal('240.00'), 'deuda_pendiente': Decimal('240.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Marco Antonio Espinoza Ríos', 'dni': '72000028', 'codigo_usuario': 'I00000038', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Cocina internacional', 'monto_total': Decimal('480.00'), 'monto_pagado': Decimal('240.00'), 'deuda_pendiente': Decimal('240.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Sebastián Andrés Núñez Valdez', 'dni': '72000009', 'codigo_usuario': 'I00000019', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'monto_total': Decimal('465.00'), 'monto_pagado': Decimal('232.50'), 'deuda_pendiente': Decimal('232.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Diana Paola Ramírez Soto', 'dni': '72000008', 'codigo_usuario': 'I00000018', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'monto_total': Decimal('465.00'), 'monto_pagado': Decimal('232.50'), 'deuda_pendiente': Decimal('232.50'), 'estado_financiero': 'parcial'}, {'alumno': 'Fátima Nicol Vargas Mejía', 'dni': '72000038', 'codigo_usuario': 'I00000048', 'carrera': 'Pastelería y Panadería', 'salon': 'Pastelería y Panadería - Promoción 2026', 'modulo': 'Panadería artesanal', 'monto_total': Decimal('450.00'), 'monto_pagado': Decimal('225.00'), 'deuda_pendiente': Decimal('225.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Esteban Alonso Paz Villacorta', 'dni': '72000039', 'codigo_usuario': 'I00000049', 'carrera': 'Pastelería y Panadería', 'salon': 'Pastelería y Panadería - Promoción 2026', 'modulo': 'Panadería artesanal', 'monto_total': Decimal('450.00'), 'monto_pagado': Decimal('225.00'), 'deuda_pendiente': Decimal('225.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Fátima Nicol Vargas Mejía', 'dni': '72000038', 'codigo_usuario': 'I00000048', 'carrera': 'Pastelería y Panadería', 'salon': 'Pastelería y Panadería - Promoción 2026', 'modulo': 'Pastelería comercial', 'monto_total': Decimal('450.00'), 'monto_pagado': Decimal('225.00'), 'deuda_pendiente': Decimal('225.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Valeria Fernanda Robles Nieto', 'dni': '72000029', 'codigo_usuario': 'I00000039', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Gestión de cocina y costos', 'monto_total': Decimal('440.00'), 'monto_pagado': Decimal('220.00'), 'deuda_pendiente': Decimal('220.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Ximena Valeria Castañeda López', 'dni': '72000018', 'codigo_usuario': 'I00000028', 'carrera': 'Estilismo', 'salon': 'Estilismo - Promoción 2026', 'modulo': 'Corte y peinado profesional', 'monto_total': Decimal('420.00'), 'monto_pagado': Decimal('210.00'), 'deuda_pendiente': Decimal('210.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Fernando Alexis Cruz Ponce', 'dni': '72000019', 'codigo_usuario': 'I00000029', 'carrera': 'Estilismo', 'salon': 'Estilismo - Promoción 2026', 'modulo': 'Corte y peinado profesional', 'monto_total': Decimal('420.00'), 'monto_pagado': Decimal('210.00'), 'deuda_pendiente': Decimal('210.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Ximena Valeria Castañeda López', 'dni': '72000018', 'codigo_usuario': 'I00000028', 'carrera': 'Estilismo', 'salon': 'Estilismo - Promoción 2026', 'modulo': 'Colorimetría y tratamiento capilar', 'monto_total': Decimal('420.00'), 'monto_pagado': Decimal('210.00'), 'deuda_pendiente': Decimal('210.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Esteban Alonso Paz Villacorta', 'dni': '72000039', 'codigo_usuario': 'I00000049', 'carrera': 'Pastelería y Panadería', 'salon': 'Pastelería y Panadería - Promoción 2026', 'modulo': 'Emprendimiento pastelero', 'monto_total': Decimal('410.00'), 'monto_pagado': Decimal('205.00'), 'deuda_pendiente': Decimal('205.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Diana Paola Ramírez Soto', 'dni': '72000008', 'codigo_usuario': 'I00000018', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'monto_total': Decimal('380.00'), 'monto_pagado': Decimal('190.00'), 'deuda_pendiente': Decimal('190.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Sebastián Andrés Núñez Valdez', 'dni': '72000009', 'codigo_usuario': 'I00000019', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'monto_total': Decimal('380.00'), 'monto_pagado': Decimal('190.00'), 'deuda_pendiente': Decimal('190.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Diana Paola Ramírez Soto', 'dni': '72000008', 'codigo_usuario': 'I00000018', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'monto_total': Decimal('380.00'), 'monto_pagado': Decimal('190.00'), 'deuda_pendiente': Decimal('190.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Fernando Alexis Cruz Ponce', 'dni': '72000019', 'codigo_usuario': 'I00000029', 'carrera': 'Estilismo', 'salon': 'Estilismo - Promoción 2026', 'modulo': 'Imagen personal y atención estética', 'monto_total': Decimal('380.00'), 'monto_pagado': Decimal('190.00'), 'deuda_pendiente': Decimal('190.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Sebastián Andrés Núñez Valdez', 'dni': '72000009', 'codigo_usuario': 'I00000019', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'monto_total': Decimal('340.00'), 'monto_pagado': Decimal('170.00'), 'deuda_pendiente': Decimal('170.00'), 'estado_financiero': 'parcial'}]}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_alumno": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "21321321",
+        "ultimo_dominio": "financiero",
+        "ultima_operacion": "alumnos_con_deuda",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

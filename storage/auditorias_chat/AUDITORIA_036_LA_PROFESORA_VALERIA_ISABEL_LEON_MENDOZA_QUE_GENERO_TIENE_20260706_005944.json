@@ -1,0 +1,81 @@
+{
+    "numero_auditoria": 36,
+    "codigo_auditoria": "AUD-036",
+    "titulo": "LA_PROFESORA_VALERIA_ISABEL_LEON_MENDOZA_QUE_GENERO_TIENE",
+    "id": "7d331d4f-8d48-4dbb-8c58-bed443b245bf",
+    "fecha": "2026-07-06",
+    "hora": "00:59:44",
+    "timestamp": "2026-07-06T00:59:44.826284",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "la profesora Valeria Isabel León Mendoza que genero tiene",
+    "respuesta": "En los registros del sistema para la profesora Valeria Isabel León Mendoza, no se encuentra especificado el campo de género.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": {
+        "id": 4,
+        "codigo_usuario": "I00000004",
+        "role": "profesor",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "Valeria Isabel León Mendoza",
+        "dni": "71000002",
+        "personal_email": "profesor02@iisem.edu.pe",
+        "phone": "901200002",
+        "especialidad": "Bartender"
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "activo",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000002",
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "buscar_profesor",
+        "ultima_entidad_consultada": "profesor"
+    },
+    "error": null
+}

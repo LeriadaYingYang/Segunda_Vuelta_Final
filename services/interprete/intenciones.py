@@ -5,6 +5,38 @@ def extraer_dni(texto):
     match = re.search(r"\b\d{8}\b", texto)
     return match.group(0) if match else None
 
+def extraer_mes(texto):
+    texto = limpiar_texto(texto)
+
+    meses = {
+        "enero": 1,
+        "febrero": 2,
+        "marzo": 3,
+        "abril": 4,
+        "mayo": 5,
+        "junio": 6,
+        "julio": 7,
+        "agosto": 8,
+        "septiembre": 9,
+        "setiembre": 9,
+        "octubre": 10,
+        "noviembre": 11,
+        "diciembre": 12
+    }
+
+    for nombre_mes, numero_mes in meses.items():
+        if nombre_mes in texto:
+            return numero_mes
+
+    match = re.search(r"\bmes\s+(\d{1,2})\b", texto)
+
+    if match:
+        mes = int(match.group(1))
+
+        if 1 <= mes <= 12:
+            return mes
+
+    return None
 
 def limpiar_texto(texto):
     return texto.lower().strip()
@@ -133,10 +165,25 @@ def detectar_accion_basica(texto, entidad):
     if contiene(texto, ["pago", "pagos", "deuda", "deudas", "cuota", "cuotas", "debe"]):
         return "alumno_pagos"
 
+    if contiene(texto, [
+    "horas trabajadas",
+    "horas dictadas",
+    "horas asistidas",
+    "cuantas horas",
+    "cuántas horas",
+    "hora trabajada",
+    "hora dictada"
+]):
+        return "profesor_asistencia"
+
     if contiene(texto, ["asistencia", "asistencias", "falta", "faltas", "tardanza", "tardanzas"]):
         if entidad == "profesor":
             return "profesor_asistencia"
-        return "alumno_asistencia"
+
+        if entidad == "alumno":
+            return "alumno_asistencia"
+
+        return "orientacion_general"
 
     if contiene(texto, ["horario", "horarios"]):
         if entidad == "profesor":
@@ -166,6 +213,7 @@ def detectar_intencion_basica(pregunta):
     nombre = extraer_nombre(texto)
     entidad = detectar_entidad(texto)
     referencia = detectar_referencia(texto)
+    mes = extraer_mes(texto)
 
     if contiene(texto, ["eliminar", "borrar", "contraseña", "password", "api key", ".env", "modificar base"]):
         return {
@@ -174,6 +222,7 @@ def detectar_intencion_basica(pregunta):
             "nombre": nombre,
             "dni": dni,
             "referencia": referencia,
+            "mes": mes,
             "bloqueado": True,
             "motivo": "Acción no permitida por seguridad."
         }
@@ -186,6 +235,7 @@ def detectar_intencion_basica(pregunta):
         "nombre": nombre,
         "dni": dni,
         "referencia": referencia,
+        "mes": mes,
         "bloqueado": False,
         "motivo": None
     }

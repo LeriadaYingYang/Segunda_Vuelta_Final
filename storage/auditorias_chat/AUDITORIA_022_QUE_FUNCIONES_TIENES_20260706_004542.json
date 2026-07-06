@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 22,
+    "codigo_auditoria": "AUD-022",
+    "titulo": "QUE_FUNCIONES_TIENES",
+    "id": "c6237623-c2e6-4d1c-87b5-e38cfce0b56d",
+    "fecha": "2026-07-06",
+    "hora": "00:45:42",
+    "timestamp": "2026-07-06T00:45:42.695996",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que funciones tienes",
+    "respuesta": "Como asistente del módulo Director del sistema IISEM, puedo ayudarte a gestionar y supervisar las siguientes áreas:\n\n1. Gestión de usuarios: Listar, crear y editar datos de alumnos, profesores y secretarias.\n2. Gestión académica: Administrar carreras, plantillas base y estructuras de módulos, unidades y actividades.\n3. Gestión de salones: Crear y editar plantillas de estudio, horarios, asignación de docentes y matrículas.\n4. Gestión de asistencia: Supervisar sesiones, registrar asistencia de alumnos y horas dictadas por profesores.\n5. Gestión de pagos: Revisar estados financieros, deudas, realizar actualizaciones de pagos y aplicar convenios.\n6. Gestión de notas: Registrar y visualizar notas, promedios y el avance académico de los alumnos.\n7. Solicitudes de admisión: Gestionar y registrar el seguimiento de los postulantes.\n8. Panel de control: Resumen de indicadores clave sobre alumnos, profesores, salones y estado financiero.\n\nSi necesitas realizar alguna tarea específica, puedes preguntarme cómo acceder o gestionar cualquiera de estos módulos. ¿En qué puedo apoyarte hoy?",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 5,
+            "codigo_usuario": "I00000005",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Andrea Lucía Torres Campos",
+            "dni": "71000003",
+            "personal_email": "profesor03@iisem.edu.pe",
+            "phone": "901200003",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_dni": "72000001",
+        "ultimo_dominio": "general",
+        "ultima_operacion": "orientacion",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

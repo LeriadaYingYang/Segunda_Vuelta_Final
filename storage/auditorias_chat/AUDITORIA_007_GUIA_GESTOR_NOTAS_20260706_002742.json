@@ -1,0 +1,93 @@
+{
+    "numero_auditoria": 7,
+    "codigo_auditoria": "AUD-007",
+    "titulo": "GUIA_GESTOR_NOTAS",
+    "id": "c9ec71b5-bcdc-453f-afbe-ec5ca9d0dd71",
+    "fecha": "2026-07-06",
+    "hora": "00:27:42",
+    "timestamp": "2026-07-06T00:27:42.086544",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "como puedo registrar notas",
+    "respuesta": "Para registrar notas en el sistema IISEM, debe utilizar el módulo Gestor de Notas, el cual permite registrar, revisar y cerrar notas por módulo, unidad, grupo y actividad académica.\n\nRuta visual:\nMenú lateral > Gestor de Notas\n\nPasos para realizar el proceso:\n\n1. Ingresar al menú Gestor de Notas.\n2. Filtrar por carrera, salón, módulo, búsqueda o estado si es necesario para localizar el grupo.\n3. Seleccionar el módulo que desea revisar.\n4. Ingresar al detalle de notas del módulo seleccionado.\n5. Registrar notas por alumno según la unidad, el grupo de evaluación y la actividad correspondiente.\n6. Verificar que las notas ingresadas estén dentro del rango permitido de 0 a 20.\n7. Guardar las notas para asegurar los cambios en el sistema.\n8. Revisar el avance del módulo y verificar si existen notas faltantes.\n9. Cerrar el módulo cuando todas las notas requeridas estén completamente registradas.\n\nAdvertencias importantes:\n\nLas notas deben estar exclusivamente entre 0 y 20.\n\nSi una nota ya existe, el sistema actualizará el valor y guardará el historial de cambios automáticamente.\n\nSi es una nota nueva, el sistema creará el registro y generará un historial inicial de forma segura.\n\nNo se debe realizar el cierre de un módulo si aún faltan notas por registrar en el sistema.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "gestor_notas",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Gestionar notas",
+            "modulo": "Gestor de Notas",
+            "ruta_visual": "Menú lateral > Gestor de Notas",
+            "descripcion": "Permite registrar, revisar y cerrar notas por módulo, unidad, grupo y actividad.",
+            "pasos": [
+                "Ingresar al menú Gestor de Notas.",
+                "Filtrar por carrera, salón, módulo, búsqueda o estado si es necesario.",
+                "Seleccionar el módulo que desea revisar.",
+                "Ingresar al detalle de notas.",
+                "Registrar notas por alumno según unidad, grupo de evaluación y actividad.",
+                "Verificar que las notas estén entre 0 y 20.",
+                "Guardar las notas.",
+                "Revisar el avance del módulo y notas faltantes.",
+                "Cerrar el módulo cuando todas las notas requeridas estén completas."
+            ],
+            "advertencias": [
+                "Las notas deben estar entre 0 y 20.",
+                "Si una nota ya existe, el sistema la actualiza y guarda historial.",
+                "Si una nota es nueva, el sistema crea el registro y también el historial inicial.",
+                "No se debe cerrar un módulo si faltan notas por registrar."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "gestor_notas",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

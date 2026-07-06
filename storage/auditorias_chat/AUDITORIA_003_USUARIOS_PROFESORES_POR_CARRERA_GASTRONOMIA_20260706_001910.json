@@ -1,0 +1,98 @@
+{
+    "numero_auditoria": 3,
+    "codigo_auditoria": "AUD-003",
+    "titulo": "USUARIOS_PROFESORES_POR_CARRERA_GASTRONOMIA",
+    "id": "61e09118-011e-4e96-b0c8-3ef2f075ffbb",
+    "fecha": "2026-07-06",
+    "hora": "00:19:10",
+    "timestamp": "2026-07-06T00:19:10.167421",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "Cuantos profesores ahí en gastronomía",
+    "respuesta": "En la carrera de Gastronomía se han encontrado 2 profesores.\n\n1. Jorge Luis Cáceres Aquino. Código: I00000008, DNI: 71000006, correo: profesor06@iisem.edu.pe. Estado: Activo. Especialidad: Gastronomía. Tiene 3 módulos y 3 salones asignados.\n\n2. Rosa Milagros Gálvez Núñez. Código: I00000007, DNI: 71000005, correo: profesor05@iisem.edu.pe. Estado: Activo. Especialidad: Gastronomía. Tiene 6 módulos y 3 salones asignados.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "usuarios",
+        "operacion": "profesores_por_carrera",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": "gastronomía"
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "profesores_por_carrera",
+        "carrera_buscada": "gastronomía",
+        "total": 2,
+        "profesores": [
+            {
+                "id": 8,
+                "codigo_usuario": "I00000008",
+                "role": "profesor",
+                "access_status": "activo",
+                "user_status": "activo",
+                "profesor": "Jorge Luis Cáceres Aquino",
+                "dni": "71000006",
+                "personal_email": "profesor06@iisem.edu.pe",
+                "phone": "901200006",
+                "especialidad": "Gastronomía",
+                "carrera": "Gastronomía",
+                "modulos_asignados": 3,
+                "salones_asignados": 3
+            },
+            {
+                "id": 7,
+                "codigo_usuario": "I00000007",
+                "role": "profesor",
+                "access_status": "activo",
+                "user_status": "activo",
+                "profesor": "Rosa Milagros Gálvez Núñez",
+                "dni": "71000005",
+                "personal_email": "profesor05@iisem.edu.pe",
+                "phone": "901200005",
+                "especialidad": "Gastronomía",
+                "carrera": "Gastronomía",
+                "modulos_asignados": 6,
+                "salones_asignados": 3
+            }
+        ]
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": null,
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "profesores_por_carrera",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

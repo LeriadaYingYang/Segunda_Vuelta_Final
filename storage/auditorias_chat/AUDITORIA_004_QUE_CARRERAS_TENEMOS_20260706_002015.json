@@ -1,0 +1,72 @@
+{
+    "numero_auditoria": 4,
+    "codigo_auditoria": "AUD-004",
+    "titulo": "QUE_CARRERAS_TENEMOS",
+    "id": "4d221c89-41d5-4b19-9300-869844870501",
+    "fecha": "2026-07-06",
+    "hora": "00:20:15",
+    "timestamp": "2026-07-06T00:20:15.779624",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que carreras tenemos",
+    "respuesta": "Actualmente en el sistema IISEM registramos las siguientes 4 carreras:\n\n1. Bartender. Estado: Activa. Cuenta con 3 salones y 10 alumnos.\n2. Estilismo. Estado: Activa. Cuenta con 3 salones y 10 alumnos.\n3. Gastronomía. Estado: Activa. Cuenta con 3 salones y 10 alumnos.\n4. Pastelería y Panadería. Estado: Activa. Cuenta con 3 salones y 10 alumnos.\n\n¿Deseas realizar alguna consulta específica sobre los módulos o alumnos de alguna de estas carreras?",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": [
+        {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        {
+            "id": 2,
+            "nombre": "Estilismo",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        {
+            "id": 3,
+            "nombre": "Gastronomía",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        {
+            "id": 4,
+            "nombre": "Pastelería y Panadería",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        }
+    ],
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "general",
+        "ultima_operacion": "orientacion",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

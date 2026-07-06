@@ -1,0 +1,119 @@
+{
+    "numero_auditoria": 26,
+    "codigo_auditoria": "AUD-026",
+    "titulo": "GUIA_REGISTRAR_USUARIO",
+    "id": "bc837702-dcb5-41a6-878d-c109092789cc",
+    "fecha": "2026-07-06",
+    "hora": "00:47:39",
+    "timestamp": "2026-07-06T00:47:39.986570",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "puedes crear usuarios",
+    "respuesta": "Como director, puedes registrar usuarios en el sistema siguiendo el procedimiento detallado a continuación.\n\nModulo: Gestión de Personal\nRuta visual: Menú lateral, luego Gestión de Personal, finalmente Registrar usuario.\n\nDescripción:\nEsta función permite registrar alumnos, profesores o secretarias. El registro queda en estado pendiente hasta que sea activado por el Admin System.\n\nPasos a seguir:\n1. Ingrese al menú lateral Gestión de Personal.\n2. Presione el botón Registrar usuario.\n3. Complete los datos personales requeridos: nombre completo, correo personal, DNI, ubicación, fecha de nacimiento, sexo, grado de instrucción, teléfono y dirección.\n4. Seleccione el rol del usuario, que puede ser Secretaria, Profesor o Alumno.\n5. En caso de seleccionar Profesor o Alumno, elija o registre su especialidad o carrera técnica.\n6. Verifique que el código institucional se haya generado automáticamente.\n7. Presione el botón Guardar Registro.\n\nAdvertencias importantes:\nEl director no asigna contraseñas temporales ni configura autenticación de dos factores.\nEl correo institucional no se completa en esta pantalla.\nEl DNI y el correo personal deben ser únicos para evitar errores al guardar el registro.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "registrar_usuario",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Registrar usuario pendiente",
+            "modulo": "Gestión de Personal",
+            "ruta_visual": "Menú lateral > Gestión de Personal > Registrar usuario",
+            "descripcion": "Permite registrar alumnos, profesores o secretarias. El registro queda pendiente de activación para Admin System.",
+            "pasos": [
+                "Ingresar al menú lateral Gestión de Personal.",
+                "Presionar el botón Registrar usuario.",
+                "Completar los datos personales: nombre completo, correo personal, DNI, ubicación, fecha de nacimiento, sexo, grado de instrucción, teléfono y dirección.",
+                "Seleccionar el rol del usuario: Secretaria, Profesor o Alumno.",
+                "Si el rol es Profesor o Alumno, seleccionar o registrar su especialidad o carrera técnica según corresponda.",
+                "Revisar el código institucional asignado automáticamente.",
+                "Presionar Guardar Registro.",
+                "El usuario quedará con acceso pendiente. Admin System completará la activación posteriormente."
+            ],
+            "advertencias": [
+                "El director no asigna contraseña temporal.",
+                "El director no configura autenticación 2FA.",
+                "El correo institucional no se completa en esta pantalla.",
+                "El DNI y correo personal no deben repetirse."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 5,
+            "codigo_usuario": "I00000005",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Andrea Lucía Torres Campos",
+            "dni": "71000003",
+            "personal_email": "profesor03@iisem.edu.pe",
+            "phone": "901200003",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_dni": "72000001",
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "registrar_usuario",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

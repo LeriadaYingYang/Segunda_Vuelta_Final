@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 17,
+    "codigo_auditoria": "AUD-017",
+    "titulo": "COMO_ME_LLAMO",
+    "id": "c162fcd3-5c62-48dc-a450-1059b9753161",
+    "fecha": "2026-07-06",
+    "hora": "00:35:38",
+    "timestamp": "2026-07-06T00:35:38.702972",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "como me llamo",
+    "respuesta": "Usted es María Fernanda Rojas Villanueva, directora del sistema IISEM.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 12,
+            "codigo_usuario": "I00000012",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Brenda Camila Paredes Rubio",
+            "dni": "72000002",
+            "personal_email": "alumno02@iisem.edu.pe",
+            "phone": "902300002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000002",
+        "ultimo_dominio": "general",
+        "ultima_operacion": "identidad_director",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

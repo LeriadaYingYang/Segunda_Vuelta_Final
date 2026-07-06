@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 47,
+    "codigo_auditoria": "AUD-047",
+    "titulo": "QUE_PERMISOS_TENGO",
+    "id": "eec879a1-d9ef-4a2a-aeaa-c5a39fd5b72d",
+    "fecha": "2026-07-06",
+    "hora": "01:11:41",
+    "timestamp": "2026-07-06T01:11:41.912170",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que permisos tengo",
+    "respuesta": "Usted cuenta con los permisos de director en el sistema IISEM. Bajo este rol, usted tiene acceso total para gestionar los siguientes procesos:\n\n1. Gestión de usuarios: Listar, crear y editar registros de alumnos, profesores y secretarias.\n2. Solicitudes de admisión: Revisar y marcar solicitudes como atendidas.\n3. Gestor del instituto: Crear y administrar carreras y plantillas académicas base.\n4. Salones y plantillas de estudio: Crear, editar y asignar docentes y alumnos a nuevos salones.\n5. Asistencia: Monitorear la asistencia de alumnos y docentes, además de gestionar el cierre de sesiones.\n6. Gestión de pagos: Visualizar estados financieros por carrera o alumno, aplicar convenios y actualizar pagos.\n7. Gestión de notas: Registrar y supervisar el avance de notas por alumno, cerrar módulos y revisar historiales.\n8. Panel principal: Visualizar indicadores generales del instituto y el estado actual de los salones.\n\nComo director, usted supervisa la operatividad del sistema y garantiza que la información académica y administrativa se mantenga actualizada. No tiene permisos para modificar configuraciones internas, contraseñas de sistema o credenciales de seguridad.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "72000010",
+        "ultimo_dominio": "general",
+        "ultima_operacion": "orientacion",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

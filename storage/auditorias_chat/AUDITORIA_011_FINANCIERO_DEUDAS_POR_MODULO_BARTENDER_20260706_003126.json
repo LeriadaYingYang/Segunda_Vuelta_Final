@@ -1,0 +1,73 @@
+{
+    "numero_auditoria": 11,
+    "codigo_auditoria": "AUD-011",
+    "titulo": "FINANCIERO_DEUDAS_POR_MODULO_BARTENDER",
+    "id": "7bfee960-a9fc-434c-b5db-12eb3258e6d0",
+    "fecha": "2026-07-06",
+    "hora": "00:31:26",
+    "timestamp": "2026-07-06T00:31:26.419362",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que alumnos tenian",
+    "respuesta": "No se encontraron registros de alumnos con deuda en el módulo de Barismo y bebidas calientes, ya que todos los pagos se encuentran al día.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "financiero",
+        "operacion": "deudas_por_modulo",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": "Bartender - Promoción 2024",
+            "salon_id": null,
+            "modulo": "Barismo y bebidas calientes",
+            "modulo_id": 2,
+            "carrera": "Bartender"
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": "ultimo",
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "deudas_por_modulo",
+        "total": 0,
+        "deudas": [],
+        "mensaje": "No encontré deudas pendientes en el módulo seleccionado."
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 2,
+            "modulo": "Barismo y bebidas calientes",
+            "salon": "Bartender - Promoción 2024",
+            "carrera": "Bartender",
+            "estado_modulo": "finalizado"
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "financiero",
+        "ultima_operacion": "deudas_por_modulo",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

@@ -1,0 +1,95 @@
+{
+    "numero_auditoria": 41,
+    "codigo_auditoria": "AUD-041",
+    "titulo": "ACADEMICO_RENDIMIENTO_PROFESOR_CARLOS_EDUARDO_BENITES_PAREDE",
+    "id": "65450284-db83-4e85-9376-f34ac3eb3c2c",
+    "fecha": "2026-07-06",
+    "hora": "01:06:19",
+    "timestamp": "2026-07-06T01:06:19.658788",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que enseña el profesor Carlos Eduardo Benites Paredes",
+    "respuesta": "El profesor Carlos Eduardo Benites Paredes enseña en la carrera de Bartender, dictando los módulos de Coctelería clásica y moderna y Gestión operativa de bar en los salones de Promoción 2024, 2025 y 2026.\n\nAquí tiene un resumen de su desempeño académico actual:\n\n1. Salón Bartender - Promoción 2024: Enseña Coctelería clásica y moderna con un promedio de 14.50 y Gestión operativa de bar con 16.50. Todos sus alumnos han aprobado.\n\n2. Salón Bartender - Promoción 2025: Enseña Coctelería clásica y moderna con un promedio de 15.50 y Gestión operativa de bar con 17.50. Todos sus alumnos han aprobado.\n\n3. Salón Bartender - Promoción 2026: Enseña Coctelería clásica y moderna con un promedio de 17.00. En el módulo de Gestión operativa de bar, los 4 alumnos evaluados se encuentran actualmente como reprobados.\n\nSi desea ver el detalle específico de alguno de estos módulos o salones, por favor indíquelo.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "academico",
+        "operacion": "rendimiento_profesor",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": "Carlos Eduardo Benites Paredes",
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": "{'tipo_reporte': 'aprobados_reprobados_profesor', 'profesor': {'id': 3, 'codigo_usuario': 'I00000003', 'role': 'profesor', 'access_status': 'activo', 'user_status': 'activo', 'name': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'personal_email': 'profesor01@iisem.edu.pe', 'phone': '901200001', 'especialidad': 'Bartender'}, 'resultado': [{'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'modulo_id': 1, 'modulo': 'Coctelería clásica y moderna', 'salon': 'Bartender - Promoción 2024', 'carrera': 'Bartender', 'total_alumnos_evaluados': 3, 'aprobados': Decimal('3'), 'reprobados': Decimal('0'), 'promedio_general': Decimal('14.50')}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'modulo_id': 3, 'modulo': 'Gestión operativa de bar', 'salon': 'Bartender - Promoción 2024', 'carrera': 'Bartender', 'total_alumnos_evaluados': 3, 'aprobados': Decimal('3'), 'reprobados': Decimal('0'), 'promedio_general': Decimal('16.50')}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'modulo_id': 4, 'modulo': 'Coctelería clásica y moderna', 'salon': 'Bartender - Promoción 2025', 'carrera': 'Bartender', 'total_alumnos_evaluados': 3, 'aprobados': Decimal('3'), 'reprobados': Decimal('0'), 'promedio_general': Decimal('15.50')}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'modulo_id': 6, 'modulo': 'Gestión operativa de bar', 'salon': 'Bartender - Promoción 2025', 'carrera': 'Bartender', 'total_alumnos_evaluados': 3, 'aprobados': Decimal('3'), 'reprobados': Decimal('0'), 'promedio_general': Decimal('17.50')}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'modulo_id': 7, 'modulo': 'Coctelería clásica y moderna', 'salon': 'Bartender - Promoción 2026', 'carrera': 'Bartender', 'total_alumnos_evaluados': 4, 'aprobados': Decimal('4'), 'reprobados': Decimal('0'), 'promedio_general': Decimal('17.00')}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'modulo_id': 9, 'modulo': 'Gestión operativa de bar', 'salon': 'Bartender - Promoción 2026', 'carrera': 'Bartender', 'total_alumnos_evaluados': 4, 'aprobados': Decimal('0'), 'reprobados': Decimal('4'), 'promedio_general': Decimal('0.00')}], 'criterio': 'Aprobado desde 13.'}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_alumno": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "21321321",
+        "ultimo_dominio": "academico",
+        "ultima_operacion": "rendimiento_profesor",
+        "ultima_entidad_consultada": "profesor"
+    },
+    "error": null
+}

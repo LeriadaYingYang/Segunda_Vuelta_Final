@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 28,
+    "codigo_auditoria": "AUD-028",
+    "titulo": "QUE_ALUMNO_TIENE_BAJA_NOTA_DE_GASTRONOMIA",
+    "id": "0a09f7d5-19c3-4192-b456-5c8147d75692",
+    "fecha": "2026-07-06",
+    "hora": "00:50:12",
+    "timestamp": "2026-07-06T00:50:12.682364",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "que alumno tiene baja nota de gastronomia",
+    "respuesta": "No se encontraron registros reales para esa consulta. Por favor, indique el nombre completo del alumno o su DNI para realizar la búsqueda de sus notas en el módulo de Gastronomía.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000001",
+        "ultimo_dominio": "academico",
+        "ultima_operacion": "notas_alumno",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

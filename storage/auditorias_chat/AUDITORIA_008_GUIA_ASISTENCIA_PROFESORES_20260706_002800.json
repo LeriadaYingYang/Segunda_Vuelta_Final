@@ -1,0 +1,92 @@
+{
+    "numero_auditoria": 8,
+    "codigo_auditoria": "AUD-008",
+    "titulo": "GUIA_ASISTENCIA_PROFESORES",
+    "id": "5699c9e4-77ff-49f1-a818-2f14968fe0e5",
+    "fecha": "2026-07-06",
+    "hora": "00:28:00",
+    "timestamp": "2026-07-06T00:28:00.550555",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "como puedo registrar asistencia de los profesores",
+    "respuesta": "Para registrar la asistencia de los profesores en el sistema IISEM, debe seguir estos pasos en el módulo de Gestor de Asistencia:\n\nMódulo: Gestor de Asistencia\nRuta visual: Menú lateral > Gestor de Asistencia > Asistencia de Profesores\nDescripción: Esta función permite controlar la asistencia docente por módulo, salón y fecha.\n\nPasos a seguir:\n1. Ingresar al menú Gestor de Asistencia.\n2. Seleccionar Asistencia de Profesores.\n3. Ubicar el módulo donde el profesor está asignado.\n4. Presionar el botón Ver fechas.\n5. Seleccionar la fecha de la clase correspondiente.\n6. Registrar el estado de asistencia del profesor.\n7. Registrar la hora de ingreso y la hora de salida si corresponde.\n8. Verificar que las horas dictadas sean correctas.\n9. Guardar el registro.\n\nAdvertencias importantes:\nLa asistencia docente depende de los módulos asignados en la Plantilla de Estudio.\nLas horas dictadas deben corresponder al horario real registrado.\nSi un profesor no aparece en la lista, asegúrese de que esté correctamente asignado a un módulo activo.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "asistencia_profesores",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Registrar asistencia de profesores",
+            "modulo": "Gestor de Asistencia",
+            "ruta_visual": "Menú lateral > Gestor de Asistencia > Asistencia de Profesores",
+            "descripcion": "Permite controlar la asistencia docente por módulo, salón y fecha.",
+            "pasos": [
+                "Ingresar al menú Gestor de Asistencia.",
+                "Seleccionar Asistencia de Profesores.",
+                "Ubicar el módulo con profesor asignado.",
+                "Presionar Ver fechas.",
+                "Seleccionar la fecha de clase.",
+                "Registrar estado de asistencia del profesor.",
+                "Registrar hora de ingreso y hora de salida si corresponde.",
+                "Verificar las horas dictadas.",
+                "Guardar el registro."
+            ],
+            "advertencias": [
+                "La asistencia docente depende de los módulos asignados en Plantilla de Estudio.",
+                "Las horas dictadas deben corresponder al horario real registrado.",
+                "Si un profesor no aparece, primero debe estar asignado a un módulo."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "asistencia_profesores",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

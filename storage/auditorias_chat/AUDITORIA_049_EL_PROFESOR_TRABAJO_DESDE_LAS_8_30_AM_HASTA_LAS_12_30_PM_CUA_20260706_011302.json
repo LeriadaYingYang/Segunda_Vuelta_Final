@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 49,
+    "codigo_auditoria": "AUD-049",
+    "titulo": "EL_PROFESOR_TRABAJO_DESDE_LAS_8_30_AM_HASTA_LAS_12_30_PM_CUA",
+    "id": "6133aed4-961a-45c4-b427-a3b726f48ee0",
+    "fecha": "2026-07-06",
+    "hora": "01:13:02",
+    "timestamp": "2026-07-06T01:13:02.182627",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "el profesor trabajo desde las 8:30 am hasta las 12:30 pm cuantas horas trabajo",
+    "respuesta": "Basado en los registros del sistema para la profesora Valeria Isabel León Mendoza, las horas dictadas en sus módulos recientes son las siguientes:\n\nEn el salón Bartender Promoción 2024, módulo Barismo y bebidas calientes, ha registrado un total de 12.00 horas dictadas con 4 asistencias registradas como presente.\n\nEn el salón Bartender Promoción 2025, módulo Barismo y bebidas calientes, ha registrado un total de 12.00 horas dictadas, con 3 asistencias presente y 1 tardanza.\n\nEn el salón Bartender Promoción 2026, módulo Barismo y bebidas calientes, ha registrado un total de 12.00 horas dictadas con 4 asistencias registradas como presente.\n\nEl sistema registra las horas dictadas según el desempeño real en cada sesión y no por el cálculo manual de ingreso y salida. Si desea revisar el detalle de una sesión específica o tiene dudas sobre un registro en particular, puedo mostrarle el historial detallado de sus asistencias.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": "{'profesor': {'id': 4, 'codigo_usuario': 'I00000004', 'role': 'profesor', 'access_status': 'activo', 'user_status': 'activo', 'name': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'personal_email': 'profesor02@iisem.edu.pe', 'phone': '901200002', 'especialidad': 'Bartender'}, 'resumen_asistencia': [{'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'primera_fecha': datetime.date(2024, 5, 11), 'ultima_fecha': datetime.date(2024, 6, 1), 'total_sesiones': 4, 'presentes': Decimal('4'), 'tardanzas': Decimal('0'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Barismo y bebidas calientes', 'primera_fecha': datetime.date(2025, 5, 11), 'ultima_fecha': datetime.date(2025, 6, 1), 'total_sesiones': 4, 'presentes': Decimal('3'), 'tardanzas': Decimal('1'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'primera_fecha': datetime.date(2026, 5, 11), 'ultima_fecha': datetime.date(2026, 6, 1), 'total_sesiones': 4, 'presentes': Decimal('4'), 'tardanzas': Decimal('0'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}], 'detalle_asistencia': [{'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2024, 5, 11), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2024, 5, 18), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2024, 5, 25), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2024, 6, 1), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2025, 5, 11), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=50400), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2025, 5, 18), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=50400), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2025, 5, 25), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'tardanza', 'check_in_time': datetime.timedelta(seconds=51480), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Ingreso con tardanza justificada por tráfico.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2025, 6, 1), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=50400), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2026, 5, 11), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2026, 5, 18), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2026, 5, 25), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Valeria Isabel León Mendoza', 'dni': '71000002', 'codigo_usuario': 'I00000004', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Barismo y bebidas calientes', 'session_date': datetime.date(2026, 6, 1), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}], 'regla': 'Usar teaching_hours guardado en la base de datos. No recalcular con hora de ingreso y salida.'}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000002",
+        "ultimo_dominio": "asistencia",
+        "ultima_operacion": "horas_profesor",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

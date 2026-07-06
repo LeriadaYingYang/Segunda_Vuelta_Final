@@ -1,0 +1,120 @@
+{
+    "numero_auditoria": 24,
+    "codigo_auditoria": "AUD-024",
+    "titulo": "GUIA_GESTOR_NOTAS",
+    "id": "92681100-6405-4a16-a0bc-f899eee45b1c",
+    "fecha": "2026-07-06",
+    "hora": "00:46:47",
+    "timestamp": "2026-07-06T00:46:47.840175",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "notas como funciona",
+    "respuesta": "El módulo Gestor de Notas permite registrar, revisar y cerrar notas por módulo, unidad, grupo y actividad. Para utilizarlo, siga esta ruta y pasos:\n\nRuta visual: Menú lateral, luego Gestor de Notas.\n\nPasos a seguir:\n1. Ingrese al menú Gestor de Notas.\n2. Filtre por carrera, salón, módulo, búsqueda o estado si es necesario.\n3. Seleccione el módulo que desea revisar.\n4. Ingrese al detalle de notas.\n5. Registre las notas por alumno según la unidad, grupo de evaluación y actividad correspondiente.\n6. Verifique que las notas ingresadas estén en el rango de 0 a 20.\n7. Guarde las notas.\n8. Revise el avance del módulo y verifique si existen notas faltantes.\n9. Cierre el módulo una vez que todas las notas requeridas estén completas.\n\nAdvertencias importantes:\nLas notas deben estar entre 0 y 20. Si una nota ya existe, el sistema la actualiza y genera un historial. Si la nota es nueva, el sistema crea el registro y el historial inicial. No se debe cerrar un módulo si aún faltan notas por registrar.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "gestor_notas",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Gestionar notas",
+            "modulo": "Gestor de Notas",
+            "ruta_visual": "Menú lateral > Gestor de Notas",
+            "descripcion": "Permite registrar, revisar y cerrar notas por módulo, unidad, grupo y actividad.",
+            "pasos": [
+                "Ingresar al menú Gestor de Notas.",
+                "Filtrar por carrera, salón, módulo, búsqueda o estado si es necesario.",
+                "Seleccionar el módulo que desea revisar.",
+                "Ingresar al detalle de notas.",
+                "Registrar notas por alumno según unidad, grupo de evaluación y actividad.",
+                "Verificar que las notas estén entre 0 y 20.",
+                "Guardar las notas.",
+                "Revisar el avance del módulo y notas faltantes.",
+                "Cerrar el módulo cuando todas las notas requeridas estén completas."
+            ],
+            "advertencias": [
+                "Las notas deben estar entre 0 y 20.",
+                "Si una nota ya existe, el sistema la actualiza y guarda historial.",
+                "Si una nota es nueva, el sistema crea el registro y también el historial inicial.",
+                "No se debe cerrar un módulo si faltan notas por registrar."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 5,
+            "codigo_usuario": "I00000005",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Andrea Lucía Torres Campos",
+            "dni": "71000003",
+            "personal_email": "profesor03@iisem.edu.pe",
+            "phone": "901200003",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_dni": "72000001",
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "gestor_notas",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

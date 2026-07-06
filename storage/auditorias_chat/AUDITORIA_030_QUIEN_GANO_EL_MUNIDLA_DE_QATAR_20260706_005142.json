@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 30,
+    "codigo_auditoria": "AUD-030",
+    "titulo": "QUIEN_GANO_EL_MUNIDLA_DE_QATAR",
+    "id": "444a6db8-5288-49b8-8891-edf725eacdc9",
+    "fecha": "2026-07-06",
+    "hora": "00:51:42",
+    "timestamp": "2026-07-06T00:51:42.114419",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "quien gano el munidla de qatar",
+    "respuesta": "Mi función es asistirte exclusivamente en la gestión académica, administrativa y operativa del sistema IISEM. No tengo información sobre eventos deportivos o temas ajenos al instituto. ¿Deseas ayuda con alguna gestión de usuarios, notas, pagos, asistencia o carreras?",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000001",
+        "ultimo_dominio": "general",
+        "ultima_operacion": "orientacion",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

@@ -1,0 +1,84 @@
+{
+    "numero_auditoria": 37,
+    "codigo_auditoria": "AUD-037",
+    "titulo": "ESTADO_ACTUAL_DE_LUIS_PESTANA_CHAVEZ_MEDINA",
+    "id": "7333faa6-ded3-40a3-982c-f9b024d6acba",
+    "fecha": "2026-07-06",
+    "hora": "01:01:00",
+    "timestamp": "2026-07-06T01:01:00.317199",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "estado actual de Luis Pestaña Chávez Medina",
+    "respuesta": "El alumno Luis Pestaña Chávez Medina, identificado con el código I00000051, se encuentra registrado actualmente con el estado de retirado y su acceso al sistema está pendiente. No se encontraron registros adicionales de actividades académicas o financieras asociadas a su perfil en este momento.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": {
+        "alumno": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "estado_general": []
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_alumno": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "21321321",
+        "ultimo_dominio": "academico",
+        "ultima_operacion": "notas_alumno",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

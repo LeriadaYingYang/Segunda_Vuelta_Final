@@ -1,0 +1,114 @@
+{
+    "numero_auditoria": 29,
+    "codigo_auditoria": "AUD-029",
+    "titulo": "GUIA_EDITAR_USUARIO",
+    "id": "3179615d-f49c-4e49-b93e-5f5ad988013b",
+    "fecha": "2026-07-06",
+    "hora": "00:50:41",
+    "timestamp": "2026-07-06T00:50:41.243327",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "puedes cambiar mi contraseña",
+    "respuesta": "No tengo acceso a la gestión de contraseñas, claves o seguridad de cuentas de usuario dentro del sistema IISEM. Mi función es asistir exclusivamente en la gestión académica, administrativa y operativa. Si necesita cambiar sus credenciales de acceso, le sugiero contactar al administrador del sistema o al departamento técnico del instituto. ¿Desea ayuda con alguna otra función del módulo Director?",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "editar_usuario",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Editar usuario registrado",
+            "modulo": "Gestión de Personal",
+            "ruta_visual": "Menú lateral > Gestión de Personal > Editar",
+            "descripcion": "Permite corregir o actualizar datos personales y académicos del usuario registrado.",
+            "pasos": [
+                "Ingresar al menú Gestión de Personal.",
+                "Buscar al usuario por nombre, DNI, código o celular.",
+                "Presionar el botón Editar en la fila del usuario.",
+                "Modificar los datos permitidos.",
+                "Guardar los cambios."
+            ],
+            "advertencias": [
+                "No se debe usar esta opción para activar cuentas.",
+                "La activación de acceso corresponde a Admin System."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000001",
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "editar_usuario",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

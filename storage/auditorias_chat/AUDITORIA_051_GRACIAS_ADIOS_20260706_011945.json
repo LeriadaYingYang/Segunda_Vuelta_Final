@@ -1,0 +1,37 @@
+{
+    "numero_auditoria": 51,
+    "codigo_auditoria": "AUD-051",
+    "titulo": "GRACIAS_ADIOS",
+    "id": "ce7242d7-2bab-4dcc-b836-f3d8b7029735",
+    "fecha": "2026-07-06",
+    "hora": "01:19:45",
+    "timestamp": "2026-07-06T01:19:45.913697",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "gracias adios",
+    "respuesta": "Hasta pronto. Quedo a su disposición para cualquier consulta adicional sobre la gestión académica o administrativa del sistema IISEM.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": null,
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "general",
+        "ultima_operacion": "orientacion",
+        "ultima_entidad_consultada": null
+    },
+    "error": null
+}

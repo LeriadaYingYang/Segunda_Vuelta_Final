@@ -1,0 +1,95 @@
+{
+    "numero_auditoria": 40,
+    "codigo_auditoria": "AUD-040",
+    "titulo": "FINANCIERO_DEUDA_ALUMNO_ANTHONY_JAIR_ALVA_MEDINA",
+    "id": "17b2f630-9930-40f7-a48b-31f99c0e2897",
+    "fecha": "2026-07-06",
+    "hora": "01:04:53",
+    "timestamp": "2026-07-06T01:04:53.339767",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "Anthony Jair Alva Medina cuanto debe",
+    "respuesta": "El alumno Anthony Jair Alva Medina, código I00000040, presenta actualmente una deuda pendiente de 264.00 soles.\n\nSu situación financiera detallada por módulos en la carrera de Gastronomía, salón Gastronomía - Promoción 2026, es la siguiente:\n\n1. Cocina internacional: Monto total 440.00, monto pagado 176.00, deuda pendiente 264.00, estado financiero parcial.\n2. Cocina peruana básica: Monto total 565.00, monto pagado 565.00, deuda pendiente 0.00, estado financiero pagado.\n3. Gestión de cocina y costos: Monto total 480.00, monto pagado 480.00, deuda pendiente 0.00, estado financiero pagado.\n\nEl alumno mantiene un estado activo en el sistema.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "financiero",
+        "operacion": "deuda_alumno",
+        "entidades": {
+            "alumno": "Anthony Jair Alva Medina",
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": true,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": "{'tipo_reporte': 'deuda_alumno', 'alumno': {'id': 40, 'alumno': 'Anthony Jair Alva Medina', 'dni': '72000030', 'codigo_usuario': 'I00000040', 'role': 'alumno', 'user_status': 'activo', 'access_status': 'activo'}, 'deuda': [{'alumno': 'Anthony Jair Alva Medina', 'dni': '72000030', 'codigo_usuario': 'I00000040', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Cocina internacional', 'monto_total': Decimal('440.00'), 'monto_pagado': Decimal('176.00'), 'deuda_pendiente': Decimal('264.00'), 'estado_financiero': 'parcial'}, {'alumno': 'Anthony Jair Alva Medina', 'dni': '72000030', 'codigo_usuario': 'I00000040', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Cocina peruana básica', 'monto_total': Decimal('565.00'), 'monto_pagado': Decimal('565.00'), 'deuda_pendiente': Decimal('0.00'), 'estado_financiero': 'pagado'}, {'alumno': 'Anthony Jair Alva Medina', 'dni': '72000030', 'codigo_usuario': 'I00000040', 'carrera': 'Gastronomía', 'salon': 'Gastronomía - Promoción 2026', 'modulo': 'Gestión de cocina y costos', 'monto_total': Decimal('480.00'), 'monto_pagado': Decimal('480.00'), 'deuda_pendiente': Decimal('0.00'), 'estado_financiero': 'pagado'}]}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_alumno": {
+            "id": 51,
+            "codigo_usuario": "I00000051",
+            "role": "alumno",
+            "access_status": "pendiente",
+            "user_status": "retirado",
+            "name": "Luis Pestaña Chávez Medina",
+            "dni": "21321321",
+            "personal_email": "luis@iisem.edu.pe",
+            "phone": "9876776872",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "21321321",
+        "ultimo_dominio": "financiero",
+        "ultima_operacion": "deuda_alumno",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

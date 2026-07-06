@@ -1,0 +1,88 @@
+{
+    "numero_auditoria": 10,
+    "codigo_auditoria": "AUD-010",
+    "titulo": "GUIA_DIFERENCIA_PLANTILLAS",
+    "id": "89f66734-3fa7-4484-a299-baabbc017f0a",
+    "fecha": "2026-07-06",
+    "hora": "00:29:54",
+    "timestamp": "2026-07-06T00:29:54.222213",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "como funciona el gestor de plantilla",
+    "respuesta": "La diferencia entre el Gestor de Plantilla y la Plantilla de Estudio es fundamental para la administración académica en IISEM.\n\nModulo: Gestor Plantilla y Plantilla de Estudio\nRuta visual: Menú lateral > Gestor Plantilla / Plantilla de Estudio\nDescripcion: El Gestor de Plantilla crea la estructura académica base, mientras que la Plantilla de Estudio crea salones reales con alumnos, profesores, horarios y pagos.\n\nPasos para su gestión:\n1. Use el Gestor de Plantilla para crear o revisar la estructura base de una carrera (módulos, unidades, grupos y actividades).\n2. Use la Plantilla de Estudio para abrir un salón real.\n3. En la Plantilla de Estudio se vinculan los módulos definidos previamente, el profesor, los alumnos, los horarios y los esquemas de pago.\n4. Tenga presente que el registro de notas, asistencias y pagos se realiza siempre sobre la Plantilla de Estudio, no sobre la plantilla base.\n\nAdvertencias importantes:\nLa plantilla académica base no contiene alumnos.\nLos alumnos se asignan únicamente al momento de crear la plantilla de estudio o salón.\nSi desea consultar información sobre los integrantes de un grupo, debe dirigirse a los módulos de salones o plantillas de estudio.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "diferencia_plantillas",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Diferencia entre Gestor Plantilla y Plantilla de Estudio",
+            "modulo": "Gestor Plantilla y Plantilla de Estudio",
+            "ruta_visual": "Menú lateral > Gestor Plantilla / Plantilla de Estudio",
+            "descripcion": "Gestor Plantilla crea la estructura académica base. Plantilla de Estudio crea salones reales con alumnos, profesores, horarios y pagos.",
+            "pasos": [
+                "Usar Gestor Plantilla cuando se desea crear o revisar la estructura base de una carrera.",
+                "Usar Plantilla de Estudio cuando se desea abrir un salón real.",
+                "En Gestor Plantilla se definen módulos, unidades, grupos y actividades.",
+                "En Plantilla de Estudio se seleccionan módulos, profesor, alumnos, horarios y pagos.",
+                "Las notas, asistencias y pagos trabajan sobre la Plantilla de Estudio, no directamente sobre la plantilla base."
+            ],
+            "advertencias": [
+                "La plantilla académica base no tiene alumnos.",
+                "Los alumnos se asignan al crear la plantilla de estudio o salón.",
+                "Si se consulta quiénes están en una plantilla, normalmente se debe buscar en salones o plantillas de estudio."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "diferencia_plantillas",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 27,
+    "codigo_auditoria": "AUD-027",
+    "titulo": "DEL_MES_DE_JULIO_2026",
+    "id": "129bb399-7a8f-42f1-90a3-e18f117ba008",
+    "fecha": "2026-07-06",
+    "hora": "00:49:17",
+    "timestamp": "2026-07-06T00:49:17.574250",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "del mes de julio 2026",
+    "respuesta": "En el mes de julio de 2026, el profesor Carlos Eduardo Benites Paredes registra la siguiente asistencia en el módulo Gestión operativa de bar del salón Bartender - Promoción 2026:\n\nSesiones registradas: 3\nEstado: Presente en todas las sesiones\nHoras dictadas: 9.00 horas\n\nSe realizaron clases los días 11, 18 y 25 de julio de 2026, todas con la observación de clase realizada con normalidad.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": "{'profesor': {'id': 3, 'codigo_usuario': 'I00000003', 'role': 'profesor', 'access_status': 'activo', 'user_status': 'activo', 'name': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'personal_email': 'profesor01@iisem.edu.pe', 'phone': '901200001', 'especialidad': 'Bartender'}, 'resumen_asistencia': [{'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Coctelería clásica y moderna', 'primera_fecha': datetime.date(2024, 3, 4), 'ultima_fecha': datetime.date(2024, 4, 22), 'total_sesiones': 22, 'presentes': Decimal('4'), 'tardanzas': Decimal('0'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('18'), 'total_horas': '12.00'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'primera_fecha': datetime.date(2024, 7, 11), 'ultima_fecha': datetime.date(2024, 8, 1), 'total_sesiones': 4, 'presentes': Decimal('4'), 'tardanzas': Decimal('0'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Coctelería clásica y moderna', 'primera_fecha': datetime.date(2025, 3, 11), 'ultima_fecha': datetime.date(2025, 4, 1), 'total_sesiones': 4, 'presentes': Decimal('3'), 'tardanzas': Decimal('1'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Gestión operativa de bar', 'primera_fecha': datetime.date(2025, 7, 11), 'ultima_fecha': datetime.date(2025, 8, 1), 'total_sesiones': 4, 'presentes': Decimal('3'), 'tardanzas': Decimal('1'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Coctelería clásica y moderna', 'primera_fecha': datetime.date(2026, 3, 11), 'ultima_fecha': datetime.date(2026, 4, 1), 'total_sesiones': 4, 'presentes': Decimal('4'), 'tardanzas': Decimal('0'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'primera_fecha': datetime.date(2026, 7, 11), 'ultima_fecha': datetime.date(2026, 8, 1), 'total_sesiones': 4, 'presentes': Decimal('4'), 'tardanzas': Decimal('0'), 'faltas': Decimal('0'), 'justificadas': Decimal('0'), 'sin_registro': Decimal('0'), 'total_horas': '12.00'}], 'detalle_asistencia': [{'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2024, 7, 11), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2024, 7, 18), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2024', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2024, 7, 25), 'start_time': datetime.timedelta(seconds=28800), 'end_time': datetime.timedelta(seconds=39600), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=28800), 'check_out_time': datetime.timedelta(seconds=39600), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2025, 7, 11), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=50400), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2025, 7, 18), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=50400), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2025', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2025, 7, 25), 'start_time': datetime.timedelta(seconds=50400), 'end_time': datetime.timedelta(seconds=61200), 'asistencia': 'tardanza', 'check_in_time': datetime.timedelta(seconds=51480), 'check_out_time': datetime.timedelta(seconds=61200), 'teaching_hours': '3.00', 'observation': 'Ingreso con tardanza justificada por tráfico.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2026, 7, 11), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2026, 7, 18), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}, {'profesor': 'Carlos Eduardo Benites Paredes', 'dni': '71000001', 'codigo_usuario': 'I00000003', 'carrera': 'Bartender', 'salon': 'Bartender - Promoción 2026', 'modulo': 'Gestión operativa de bar', 'session_date': datetime.date(2026, 7, 25), 'start_time': datetime.timedelta(seconds=66600), 'end_time': datetime.timedelta(seconds=77400), 'asistencia': 'presente', 'check_in_time': datetime.timedelta(seconds=66600), 'check_out_time': datetime.timedelta(seconds=77400), 'teaching_hours': '3.00', 'observation': 'Clase realizada con normalidad.'}], 'regla': 'Usar teaching_hours guardado en la base de datos. No recalcular con hora de ingreso y salida.'}",
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 3,
+            "codigo_usuario": "I00000003",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Carlos Eduardo Benites Paredes",
+            "dni": "71000001",
+            "personal_email": "profesor01@iisem.edu.pe",
+            "phone": "901200001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "71000001",
+        "ultimo_dominio": "asistencia",
+        "ultima_operacion": "asistencia_profesor",
+        "ultima_entidad_consultada": "profesor"
+    },
+    "error": null
+}

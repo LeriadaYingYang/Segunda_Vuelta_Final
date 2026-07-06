@@ -1,0 +1,115 @@
+{
+    "numero_auditoria": 25,
+    "codigo_auditoria": "AUD-025",
+    "titulo": "GUIA_DIFERENCIA_PLANTILLAS",
+    "id": "0fca53fd-59c2-442d-a96c-c29978f23536",
+    "fecha": "2026-07-06",
+    "hora": "00:47:12",
+    "timestamp": "2026-07-06T00:47:12.367092",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "osea primero debo crear una plantilla?",
+    "respuesta": "La diferencia entre el Gestor de Plantilla y la Plantilla de Estudio es fundamental para organizar la gestión académica del instituto.\n\nModulo: Gestor Plantilla y Plantilla de Estudio\nRuta visual: Menú lateral > Gestor Plantilla / Plantilla de Estudio\n\nDescripcion:\nEl Gestor de Plantilla crea la estructura académica base. La Plantilla de Estudio crea salones reales con alumnos, profesores, horarios y pagos.\n\nPasos:\n1. Usar Gestor Plantilla cuando se desea crear o revisar la estructura base de una carrera.\n2. Usar Plantilla de Estudio cuando se desea abrir un salón real.\n3. En Gestor Plantilla se definen módulos, unidades, grupos y actividades.\n4. En Plantilla de Estudio se seleccionan módulos, profesor, alumnos, horarios y pagos.\n5. Las notas, asistencias y pagos trabajan sobre la Plantilla de Estudio, no directamente sobre la plantilla base.\n\nAdvertencias:\nLa plantilla académica base no tiene alumnos.\nLos alumnos se asignan al crear la plantilla de estudio o salón.\nSi se consulta quiénes están en una plantilla, normalmente se debe buscar en salones o plantillas de estudio.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "diferencia_plantillas",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Diferencia entre Gestor Plantilla y Plantilla de Estudio",
+            "modulo": "Gestor Plantilla y Plantilla de Estudio",
+            "ruta_visual": "Menú lateral > Gestor Plantilla / Plantilla de Estudio",
+            "descripcion": "Gestor Plantilla crea la estructura académica base. Plantilla de Estudio crea salones reales con alumnos, profesores, horarios y pagos.",
+            "pasos": [
+                "Usar Gestor Plantilla cuando se desea crear o revisar la estructura base de una carrera.",
+                "Usar Plantilla de Estudio cuando se desea abrir un salón real.",
+                "En Gestor Plantilla se definen módulos, unidades, grupos y actividades.",
+                "En Plantilla de Estudio se seleccionan módulos, profesor, alumnos, horarios y pagos.",
+                "Las notas, asistencias y pagos trabajan sobre la Plantilla de Estudio, no directamente sobre la plantilla base."
+            ],
+            "advertencias": [
+                "La plantilla académica base no tiene alumnos.",
+                "Los alumnos se asignan al crear la plantilla de estudio o salón.",
+                "Si se consulta quiénes están en una plantilla, normalmente se debe buscar en salones o plantillas de estudio."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 11,
+            "codigo_usuario": "I00000011",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Luis Alberto Chávez Medina",
+            "dni": "72000001",
+            "personal_email": "alumno01@iisem.edu.pe",
+            "phone": "902300001",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 5,
+            "codigo_usuario": "I00000005",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Andrea Lucía Torres Campos",
+            "dni": "71000003",
+            "personal_email": "profesor03@iisem.edu.pe",
+            "phone": "901200003",
+            "especialidad": "Estilismo"
+        },
+        "ultimo_dni": "72000001",
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "diferencia_plantillas",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

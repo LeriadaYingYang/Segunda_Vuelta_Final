@@ -1,0 +1,73 @@
+{
+    "numero_auditoria": 6,
+    "codigo_auditoria": "AUD-006",
+    "titulo": "USUARIOS_CANTIDAD_ALUMNOS",
+    "id": "b56f20d5-20d0-4dac-ba09-7285d1b2553a",
+    "fecha": "2026-07-06",
+    "hora": "00:21:51",
+    "timestamp": "2026-07-06T00:21:51.891663",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "cuantos alumnos tenemos",
+    "respuesta": "Actualmente, el sistema tiene registrados un total de 41 alumnos en el instituto.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "usuarios",
+        "operacion": "cantidad_alumnos",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "cantidad_alumnos",
+        "resultado": {
+            "total_alumnos": 41
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "cantidad_alumnos",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

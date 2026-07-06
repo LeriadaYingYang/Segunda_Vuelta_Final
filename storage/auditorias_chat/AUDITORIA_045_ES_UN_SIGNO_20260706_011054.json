@@ -1,0 +1,70 @@
+{
+    "numero_auditoria": 45,
+    "codigo_auditoria": "AUD-045",
+    "titulo": "ES_UN_SIGNO",
+    "id": "09358d4e-cc8c-4a51-98a3-1d90ea8f8611",
+    "fecha": "2026-07-06",
+    "hora": "01:10:54",
+    "timestamp": "2026-07-06T01:10:54.061142",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "@ es un signo",
+    "respuesta": "Efectivamente, el símbolo @ es un signo utilizado habitualmente en direcciones de correo electrónico.\n\nComo asistente del sistema IISEM, mi función es apoyarle en la gestión administrativa y académica. Si necesita realizar alguna consulta relacionada con alumnos, profesores, notas, asistencias, pagos o cualquier funcionalidad del módulo Director, por favor indíquelo para poder asistirle.",
+    "origen": "flujo_anterior",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": null,
+    "datos_consultados": null,
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_alumno": {
+            "id": 20,
+            "codigo_usuario": "I00000020",
+            "role": "alumno",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Maricielo Fernanda Bravo Linares",
+            "dni": "72000010",
+            "personal_email": "alumno10@iisem.edu.pe",
+            "phone": "902300010",
+            "especialidad": "Bartender"
+        },
+        "ultimo_profesor": {
+            "id": 4,
+            "codigo_usuario": "I00000004",
+            "role": "profesor",
+            "access_status": "activo",
+            "user_status": "activo",
+            "name": "Valeria Isabel León Mendoza",
+            "dni": "71000002",
+            "personal_email": "profesor02@iisem.edu.pe",
+            "phone": "901200002",
+            "especialidad": "Bartender"
+        },
+        "ultimo_dni": "72000010",
+        "ultimo_dominio": "general",
+        "ultima_operacion": "orientacion",
+        "ultima_entidad_consultada": "alumno"
+    },
+    "error": null
+}

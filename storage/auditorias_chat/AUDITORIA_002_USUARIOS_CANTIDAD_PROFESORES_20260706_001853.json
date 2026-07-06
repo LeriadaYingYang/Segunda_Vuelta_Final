@@ -1,0 +1,67 @@
+{
+    "numero_auditoria": 2,
+    "codigo_auditoria": "AUD-002",
+    "titulo": "USUARIOS_CANTIDAD_PROFESORES",
+    "id": "db103632-e599-4f4d-b2ec-fb628243b8ed",
+    "fecha": "2026-07-06",
+    "hora": "00:18:53",
+    "timestamp": "2026-07-06T00:18:53.193437",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "Cuantos profesores ahi",
+    "respuesta": "Actualmente, el sistema registra un total de 8 profesores.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "usuarios",
+        "operacion": "cantidad_profesores",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "cantidad_profesores",
+        "resultado": {
+            "total_profesores": 8
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": null,
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "usuarios",
+        "ultima_operacion": "cantidad_profesores",
+        "ultima_entidad_consultada": null
+    },
+    "error": null
+}

@@ -1,0 +1,92 @@
+{
+    "numero_auditoria": 9,
+    "codigo_auditoria": "AUD-009",
+    "titulo": "GUIA_ASISTENCIA_ALUMNOS",
+    "id": "425fcfc4-c5e4-4907-a31b-eacbb4f02050",
+    "fecha": "2026-07-06",
+    "hora": "00:28:26",
+    "timestamp": "2026-07-06T00:28:26.828961",
+    "session_id": "director_2",
+    "director_id": 2,
+    "pregunta": "y para los alumnos",
+    "respuesta": "Para registrar la asistencia de los alumnos en el sistema IISEM, utilice el módulo Gestor de Asistencia siguiendo esta guía operativa:\n\nMódulo: Gestor de Asistencia\nRuta visual: Menú lateral > Gestor de Asistencia > Asistencia de Alumnos\nDescripción: Permite registrar la asistencia de estudiantes por salón, módulo y fecha programada.\n\nPasos a seguir:\n1. Ingresar al menú Gestor de Asistencia.\n2. Seleccionar Asistencia de Alumnos.\n3. Elegir el salón disponible.\n4. Presionar Ver módulos.\n5. Seleccionar el módulo correspondiente.\n6. Elegir la fecha o sesión de asistencia.\n7. Marcar a cada alumno como presente, tardanza, falta o justificado.\n8. Guardar la asistencia.\n9. Cuando todas las sesiones estén listas, el módulo podrá pasar a estado finalizado según la lógica del sistema.\n\nAdvertencias importantes:\nLa asistencia depende de las sesiones generadas por fecha y horario del salón.\nSi no aparece un salón o módulo, primero debe existir una plantilla de estudio creada.\nNo se debe registrar asistencia en un módulo equivocado.",
+    "origen": "modo_analitico",
+    "director_actual": {
+        "id": 2,
+        "codigo_usuario": "DIR000001",
+        "role": "director",
+        "access_status": "activo",
+        "user_status": "activo",
+        "name": "María Fernanda Rojas Villanueva",
+        "dni": "70000002",
+        "personal_email": "direccion@iisem.edu.pe",
+        "phone": "900100002"
+    },
+    "plan_analitico": {
+        "usar_modo_analitico": true,
+        "dominio": "guia",
+        "operacion": "asistencia_alumnos",
+        "entidades": {
+            "alumno": null,
+            "alumno_dni": null,
+            "profesor": null,
+            "profesor_dni": null,
+            "salon": null,
+            "salon_id": null,
+            "modulo": null,
+            "modulo_id": null,
+            "carrera": null
+        },
+        "filtros": {
+            "mes": null,
+            "fecha_inicio": null,
+            "fecha_fin": null,
+            "estado": null
+        },
+        "referencia": null,
+        "requiere_busqueda": false,
+        "requiere_aclaracion": false,
+        "pregunta_aclaracion": null
+    },
+    "datos_consultados": {
+        "tipo_reporte": "guia_operativa",
+        "guia": {
+            "titulo": "Registrar asistencia de alumnos",
+            "modulo": "Gestor de Asistencia",
+            "ruta_visual": "Menú lateral > Gestor de Asistencia > Asistencia de Alumnos",
+            "descripcion": "Permite registrar la asistencia de estudiantes por salón, módulo y fecha programada.",
+            "pasos": [
+                "Ingresar al menú Gestor de Asistencia.",
+                "Seleccionar Asistencia de Alumnos.",
+                "Elegir el salón disponible.",
+                "Presionar Ver módulos.",
+                "Seleccionar el módulo correspondiente.",
+                "Elegir la fecha o sesión de asistencia.",
+                "Marcar a cada alumno como presente, tardanza, falta o justificado.",
+                "Guardar la asistencia.",
+                "Cuando todas las sesiones estén listas, el módulo podrá pasar a estado finalizado según la lógica del sistema."
+            ],
+            "advertencias": [
+                "La asistencia depende de las sesiones generadas por fecha y horario del salón.",
+                "Si no aparece un salón o módulo, primero debe existir una plantilla de estudio creada.",
+                "No se debe registrar asistencia en un módulo equivocado."
+            ]
+        }
+    },
+    "memoria_resumida": {
+        "ultimo_usuario": {
+            "id": 1,
+            "nombre": "Bartender",
+            "estado": "Activa",
+            "salones": 3,
+            "alumnos": 10
+        },
+        "ultimo_alumno": null,
+        "ultimo_profesor": null,
+        "ultimo_dni": null,
+        "ultimo_dominio": "guia",
+        "ultima_operacion": "asistencia_alumnos",
+        "ultima_entidad_consultada": "carrera"
+    },
+    "error": null
+}

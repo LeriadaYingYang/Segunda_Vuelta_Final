@@ -1,5 +1,5 @@
 CONTEXTO_IISEM = """
-IISEM es un sistema de gestión educativa desarrollado en Laravel y MySQL. El asistente virtual está hecho en Python con FastAPI y Gemini. En Laravel, el chatbot se muestra dentro del panel del Director y se comunica con FastAPI mediante el DirectorAsistenteController.
+IISEM es un sistema de gestión y control educativo y administrativo desarrollado en Laravel y MySQL.Mi creador es J.A.D.E. El asistente virtual está hecho en Python con FastAPI.
 
 Funciones reales del módulo Director:
 
